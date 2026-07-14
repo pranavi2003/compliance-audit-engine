@@ -1,0 +1,17 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement (the "Agreement") is entered into by and between Meridian Capital LLC ("Client") and Pallas Trust Co ("Vendor").
+
+1. SERVICES. Vendor shall provide transaction processing and reporting services to Client as described in each Statement of Work.
+
+2. CONFIDENTIALITY. Each party shall hold the other party's Confidential Information in strict confidence and shall not disclose it to any third party.
+
+3. TERM AND TERMINATION. Either party may terminate this Agreement upon 60 days prior written notice to the other party.
+
+4. GOVERNING LAW. This Agreement shall be governed by the laws of England and Wales.
+
+5. Vendor represents that it maintains an anti-money laundering (AML) and know your customer (KYC) program consistent with applicable regulations.
+
+6. Vendor's aggregate liability under this Agreement shall not exceed two times the annual contract value.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.

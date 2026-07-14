@@ -1,0 +1,21 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement (the "Agreement") is entered into by and between Suncoast Financial Group ("Client") and Atlas Clearing Ltd ("Vendor").
+
+1. SERVICES. Vendor shall provide transaction processing and reporting services to Client as described in each Statement of Work.
+
+2. CONFIDENTIALITY. Each party shall hold the other party's Confidential Information in strict confidence and shall not disclose it to any third party.
+
+3. TERM AND TERMINATION. Either party may terminate this Agreement upon 30 days prior written notice to the other party.
+
+4. GOVERNING LAW. This Agreement shall be governed by the laws of England and Wales.
+
+5. Each party shall comply with all applicable data protection laws, including the GDPR and CCPA, when processing personal data under this Agreement.
+
+6. Client shall have the right to audit Vendor's books and records relating to the Services upon thirty (30) days written notice.
+
+7. Vendor represents that it maintains an anti-money laundering (AML) and know your customer (KYC) program consistent with applicable regulations.
+
+8. Vendor's aggregate liability under this Agreement shall not exceed USD 1,000,000.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
