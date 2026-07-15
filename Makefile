@@ -7,10 +7,10 @@ dev:
 	pip install -r requirements-dev.txt
 
 data:
-	python scripts/generate_contracts.py --count 25
+	python3 scripts/generate_contracts.py --count 25
 
 demo:
-	PYTHONPATH=src python scripts/demo.py
+	PYTHONPATH=src python3 scripts/demo.py
 
 test:
 	PYTHONPATH=src pytest tests/ -v --cov=compliance_engine --cov-report=term-missing
